@@ -1,0 +1,9 @@
+rep_name,region,deals_closed,rep_revenue,monthly_quota,quota_attainment_pct,region_total_revenue,regional_share_pct
+Meera Reddy,East,2,12000.0,8500.0,141.18,16600.0,72.29
+Kabir Patel,East,2,4600.0,8000.0,57.5,16600.0,27.71
+Rohan Verma,North,2,17699.0,11500.0,153.9,24548.0,72.1
+Vikram Singh,North,2,6849.0,9500.0,72.09,24548.0,27.9
+Ananya Iyer,South,2,10997.0,9000.0,122.19,21296.0,51.64
+Priya Nair,South,2,10299.0,11000.0,93.63,21296.0,48.36
+Aarav Sharma,West,2,19199.0,12000.0,159.99,26148.0,73.42
+Sneha Kulkarni,West,2,6949.0,10000.0,69.49,26148.0,26.58
