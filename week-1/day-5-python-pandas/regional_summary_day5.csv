@@ -1,0 +1,5 @@
+region,order_count,total_units,total_net_revenue,avg_order_value,max_order_value
+South,4,6,25344.15,6336.04,12749.15
+North,4,7,20018.2,5004.55,8549.05
+East,4,7,14293.2,3573.3,5849.1
+West,5,10,12926.15,2585.23,3798.0

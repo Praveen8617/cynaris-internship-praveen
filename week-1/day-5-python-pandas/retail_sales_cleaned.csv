@@ -1,0 +1,19 @@
+order_id,order_date,region,category,product_name,customer_email,quantity,unit_price,discount_pct,status,gross_amount,net_amount
+501,2025-05-01,West,Electronics,Wireless Mouse,aarav.sharma@example.com,2,799.0,10.0,Delivered,1598.0,1438.2
+502,2025-05-02,South,Electronics,Mechanical Keyboard,priya.nair@example.com,1,3499.0,0.0,Delivered,3499.0,3499.0
+503,2025-05-03,North,Furniture,Ergonomic Office Chair,rohan.verma@workmail.com,1,8999.0,5.0,Delivered,8999.0,8549.05
+504,2025-05-05,South,Furniture,Standing Desk Converter,not_provided,1,5499.0,0.0,Pending,5499.0,5499.0
+505,2025-05-07,West,Electronics,USB-C Hub Pro,kabir.patel@example.com,3,1299.0,15.0,Delivered,3897.0,3312.45
+506,2025-05-08,West,Stationery,Notebook Set (Pack),sneha.k@workmail.com,5,249.0,0.0,Cancelled,1245.0,1245.0
+507,2025-05-10,North,Electronics,Noise-Canceling Headset,vikram.singh@example.com,1,4999.0,10.0,Delivered,4999.0,4499.1
+508,2025-05-12,East,Home Office,Desk Lamp LED,not_provided,2,999.0,0.0,Delivered,1998.0,1998.0
+509,2025-05-14,West,Accessories,Laptop Stand Aluminum,aarav.sharma@example.com,2,1499.0,20.0,Delivered,2998.0,2398.4
+510,2025-05-16,South,Electronics,27-inch Monitor Pro,priya.nair@example.com,1,14999.0,15.0,Delivered,14999.0,12749.15
+511,2025-05-18,North,Stationery,Gel Pen Box,rohan.verma@workmail.com,4,199.0,0.0,Pending,796.0,796.0
+512,2025-05-20,East,Electronics,Webcam HD Pro,meera.reddy@example.com,2,2499.0,5.0,Delivered,4998.0,4748.1
+513,2025-05-21,East,Furniture,Modular Bookshelf,divya.rao@example.com,1,6499.0,10.0,Delivered,6499.0,5849.1
+514,2025-05-23,West,Electronics,Bluetooth Speaker,kabir.patel@example.com,2,1899.0,0.0,Delivered,3798.0,3798.0
+515,2025-05-25,North,Furniture,Filing Cabinet Mini,vikram.singh@example.com,1,6499.0,5.0,Shipped,6499.0,6174.05
+516,2025-05-26,South,Accessories,Wireless Charger Pad,not_provided,3,1199.0,0.0,Delivered,3597.0,3597.0
+517,2025-05-28,East,Stationery,Whiteboard Kit,meera.reddy@example.com,2,849.0,0.0,Delivered,1698.0,1698.0
+518,2025-05-30,West,Home Office,Monitor Riser Wood,sneha.k@workmail.com,1,2199.0,10.0,Delivered,2199.0,1979.1
