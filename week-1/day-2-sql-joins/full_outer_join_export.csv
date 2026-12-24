@@ -1,0 +1,9 @@
+customer_id,full_name,city,order_id,order_customer_id,order_date,status
+1,Aarav Sharma,Mumbai,201,1,2025-05-01,Delivered
+1,Aarav Sharma,Mumbai,202,1,2025-05-12,Shipped
+2,Priya Nair,Bengaluru,203,2,2025-05-04,Delivered
+3,Rohan Verma,Delhi,204,3,2025-05-09,Pending
+4,Ananya Iyer,Chennai,,,,
+5,Kabir Patel,Mumbai,205,5,2025-05-15,Delivered
+6,Sneha Kulkarni,Pune,,,,
+,,,206,99,2025-05-18,Delivered
